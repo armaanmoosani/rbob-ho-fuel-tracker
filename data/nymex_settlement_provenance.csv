@@ -205,3 +205,5 @@ session_date,commodity,settlement_price,schwab_symbol,yfinance_symbol,source,cap
 2026-12-14,HO,3.1604,/HOF27,,schwab,2026-12-14T13:30:41.812424-06:00,verified
 2026-12-15,RB,2.3124,/RBF27,,schwab,2026-12-15T13:30:40.496090-06:00,verified
 2026-12-15,HO,3.1362,/HOF27,,schwab,2026-12-15T13:30:40.496090-06:00,verified
+2026-12-16,RB,2.4079,/RBF27,,schwab,2026-12-16T13:30:41.495437-06:00,verified
+2026-12-16,HO,3.2438,/HOF27,,schwab,2026-12-16T13:30:41.495437-06:00,verified
