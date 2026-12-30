@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "plan_hash": "923113f81523474a545194ad96747d20121a85057f3e87710f9b1dda35f8758b",
+  "session": "2026-12-30",
+  "input_hash": "6a7331d567ac7052240d9db0a5a9452e6add422417e738548c471b9f0727e90e",
+  "computed_at": "2026-12-30T14:36:29.690964-06:00",
+  "status": "ineligible",
+  "reason": "Production signal is not an eligible same-contract settlement verdict",
+  "record_hash": "5acd09011aa8114e646cd48bf2d45ae8b0313027512542b05f112c2c9c07bc5c"
+}
